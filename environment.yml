@@ -1,0 +1,17 @@
+name: cssnx3-ml-dft
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=1.26
+  - scipy=1.11
+  - pandas=2.1
+  - scikit-learn=1.3
+  - matplotlib=3.8
+  - joblib=1.3
+  - tqdm=4.66
+  - pip
+  - pip:
+      - jinja2>=3.1       # if your LaTeX helpers use templating
+      - tabulate>=0.9     # nice table dumps (optional)
+      - seaborn>=0.13     # optional, if any script imports it
